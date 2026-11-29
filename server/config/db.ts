@@ -20,7 +20,7 @@ export async function connectDB() {
     console.log(`✅ MongoDB Connected: ${conn.connection.host}`);
     await seedDefaultUsersMongo();
   } catch (error) {
-    console.error(`❌ Error connecting to MongoDB: ${(error as Error).message}`);
+    console.error(`Error connecting to MongoDB: ${(error as Error).message}`);
     // Do not crash the process; let the application run with local storage if possible
   }
 }
